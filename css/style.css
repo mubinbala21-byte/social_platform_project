@@ -1,0 +1,30 @@
+/* css/style.css - minimal styling */
+body { font-family: Arial, sans-serif; background:#f5f6fa; color:#222; margin:0; padding:0; }
+.container { max-width:1000px; margin:20px auto; padding:10px; display:flex; gap:20px; }
+.auth { max-width:420px; margin:40px auto; display:block; }
+.topbar { background:#fff; padding:10px 20px; border-bottom:1px solid #ddd; display:flex; align-items:center; justify-content:space-between; }
+.brand a { text-decoration:none; font-weight:bold; color:#333; }
+.profile-card, .post-form { background:#fff; padding:15px; border:1px solid #e6e6e6; border-radius:8px; margin-bottom:15px; }
+.left { width:320px; }
+.feed { flex:1; }
+.avatar { width:100px; height:100px; border-radius:50%; object-fit:cover; }
+.avatar-large { width:140px; height:140px; border-radius:8px; object-fit:cover; }
+.avatar-small { width:40px; height:40px; border-radius:50%; object-fit:cover; margin-right:8px; }
+input[type=text], input[type=email], input[type=password], textarea { width:100%; padding:8px; margin:6px 0; box-sizing:border-box; border:1px solid #ccc; border-radius:4px; }
+button { padding:8px 12px; border:none; border-radius:6px; background:#2d7cff; color:#fff; cursor:pointer; }
+.post { background:#fff; padding:12px; margin-bottom:10px; border-radius:6px; border:1px solid #eee; }
+.post-user { display:flex; align-items:center; gap:8px; margin-bottom:8px; }
+.post-image img { max-width:100%; border-radius:6px; }
+.search-results { position:absolute; background:#fff; border:1px solid #ddd; width:300px; max-height:300px; overflow:auto; z-index:50; }
+.search-item { padding:6px 8px; border-bottom:1px solid #f0f0f0; }
+.preview-img { max-width:100%; max-height:180px; margin-top:8px; border-radius:6px; }
+.errors { background:#ffecec; border:1px solid #f5c2c2; padding:8px; margin-bottom:8px; border-radius:4px; color:#b70000; }
+.success { background:#e6ffed; border:1px solid #b6f1c3; padding:8px; border-radius:4px; color:#116611; }
+.messages-page { display:flex; gap:20px; }
+.convos { width:240px; background:#fff; padding:12px; border-radius:6px; }
+.conversation { flex:1; background:#fff; padding:12px; border-radius:6px; }
+.message.mine { text-align:right; background:#e8f0ff; padding:8px; margin:6px 0; border-radius:6px; }
+.message.theirs { text-align:left; background:#f0f0f0; padding:8px; margin:6px 0; border-radius:6px; }
+.profile-header { background:#fff; padding:16px; border-radius:8px; display:flex; gap:20px; align-items:center; }
+.profile-posts { flex:1; }
+.btn { display:inline-block; padding:6px 8px; background:#2d7cff; color:#fff; border-radius:6px; text-decoration:none; }
